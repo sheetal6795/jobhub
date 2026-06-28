@@ -1,0 +1,43 @@
+.navbar-custom {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  padding: 15px 40px;
+}
+
+.logo {
+  color: white;
+  font-size: 1.7rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-link-custom {
+  color: white !important;
+  font-weight: 500;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+.nav-link-custom:hover {
+  color: #ffd166 !important;
+}
+
+.btn-register {
+  background: white;
+  color: #6366f1;
+  border-radius: 25px;
+  padding: 8px 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-register:hover {
+  background: #f8f9fa;
+  transform: translateY(-2px);
+}
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}

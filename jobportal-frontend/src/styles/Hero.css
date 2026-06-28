@@ -1,0 +1,36 @@
+.hero{
+    padding:80px 0;
+    background:#f8f9ff;
+}
+
+.hero-tag{
+    display:inline-block;
+    background:#eef2ff;
+    color:#6366f1;
+    padding:8px 16px;
+    border-radius:20px;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.hero-title{
+    font-size:3rem;
+    font-weight:700;
+    color:#1e293b;
+}
+
+.hero-text{
+    margin-top:20px;
+    font-size:1.1rem;
+    color:#64748b;
+    line-height:1.8;
+}
+
+.hero-buttons{
+    margin-top:35px;
+}
+
+.hero-image{
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
