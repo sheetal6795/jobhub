@@ -29,7 +29,7 @@ function PostJob() {
     }
 
     axios
-      .post("http://localhost:8081/api/jobs", job)
+      .post("https://jobhub-backend-xmda.onrender.com/api/jobs", job)
       .then(() => {
         alert("🎉 Job Posted Successfully!");
 

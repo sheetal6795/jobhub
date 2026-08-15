@@ -14,7 +14,7 @@ function Login() {
 
   const login = () => {
     axios
-      .post("http://localhost:8081/api/auth/login", user)
+      .post("https://jobhub-backend-xmda.onrender.com/api/auth/login", user)
       .then((res) => {
         localStorage.setItem("token", res.data);
         alert("Login Successful!");

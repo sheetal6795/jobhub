@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:8081/api/jobs";
+const API = "https://jobhub-backend-xmda.onrender.com/api/jobs";
 
 export const getJobs = () => axios.get(API);
 
